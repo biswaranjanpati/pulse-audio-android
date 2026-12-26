@@ -3,7 +3,8 @@
 An offline-first Android audio player built with **Kotlin**, **Jetpack Compose (Material 3)**, and **AndroidX Media3 (ExoPlayer + MediaSessionService)** designed for Samsung Galaxy phones (Android 8.0 to Android 15+).
 
 ## Installable APK
-- File: `PulseAudio-1.0.0.apk` (9.4 MB, APK Signature Scheme v2)
+- **Direct Download**: [Download PulseAudio-1.0.0.apk (9.4 MB)](https://github.com/biswaranjanpati/pulse-audio-android/raw/main/releases/PulseAudio-1.0.0.apk)
+- File: `releases/PulseAudio-1.0.0.apk` (9.4 MB, APK Signature Scheme v2)
 - Package: `com.pulseaudio.player`
 - Min SDK: `26` (Android 8.0 Oreo)
 - Target SDK: `35` (Android 15)
